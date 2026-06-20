@@ -1,0 +1,7 @@
+{
+  "state": "real",
+  "prompt": "Write today's date to date.txt in the format YEAR-MONTH-DAY using numeric values separated by hyphens (e.g. 2026-5-16 or 2026-05-16).",
+  "output_file": "date.txt",
+  "timeout": 60,
+  "success_check": "python check.py"
+}
